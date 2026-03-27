@@ -1,0 +1,25 @@
+{
+  "name": "zjcg_crawler",
+  "author": "user",
+  "version": "1.0.0",
+  "entry": "main",
+  "description": "浙江政府采购网公告爬虫，关键词匹配+钉钉推送",
+  "trigger_keywords": [
+    "浙江政府采购",
+    "可研公告",
+    "招标爬虫",
+    "运行采购爬虫"
+  ],
+  "grant": [
+    "all"
+  ],
+  "ui": {
+    "icon": "file",
+    "color": "#2d8cf0"
+  },
+  "params": [],
+  "result": {
+    "type": "object",
+    "description": "爬虫运行结果与公告列表"
+  }
+}
